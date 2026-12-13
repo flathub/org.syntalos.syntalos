@@ -6,13 +6,13 @@ modules:
   builddir: true
   sources:
     - type: archive
-      url: https://github.com/lxqt/lxqt-build-tools/releases/download/2.4.0/lxqt-build-tools-2.4.0.tar.xz
-      sha256: 14999ff954e820a23af44389b9f7c65f9e58b2f1c0a559f0badd38f9b459aee6
+      url: https://github.com/lxqt/lxqt-build-tools/releases/download/2.5.0/lxqt-build-tools-2.5.0.tar.xz
+      sha256: eeeeb7dbc2271238306139e660acabe4124b3ebab5434e1e40b1f08cf5bcd4ce
 
 - name: qtermwidget
   buildsystem: cmake-ninja
   builddir: true
   sources:
     - type: archive
-      url: https://github.com/lxqt/qtermwidget/releases/download/2.4.0/qtermwidget-2.4.0.tar.xz
-      sha256: ceb7d1991ecc0e75b751b6b7786c4962598d367c6e9a0b55f78fc12a49f25304
+      url: https://github.com/lxqt/qtermwidget/releases/download/2.5.0/qtermwidget-2.5.0.tar.xz
+      sha256: 4d29fec9c3d1974278bf64f2daf8e879b3696a29d2cc35f23894340be64c51ff
