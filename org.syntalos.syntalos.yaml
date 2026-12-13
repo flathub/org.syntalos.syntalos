@@ -58,8 +58,8 @@ modules:
     builddir: true
     sources:
       - type: archive
-        url: https://github.com/marzer/tomlplusplus/archive/refs/tags/v3.4.0.tar.gz
-        sha256: 8517f65938a4faae9ccf8ebb36631a38c1cadfb5efa85d9a72e15b9e97d25155
+        url: https://github.com/marzer/tomlplusplus/archive/refs/tags/v3.5.1.tar.gz
+        sha256: 4821c769370a6489b6a37814f16f3769eee0f2e733a5c129d5d99e2515a95c2b
 
   - name: blake3
     buildsystem: cmake-ninja
@@ -69,8 +69,8 @@ modules:
       - -DBUILD_SHARED_LIBS:BOOL=YES
     sources:
       - type: archive
-        url: https://github.com/BLAKE3-team/BLAKE3/archive/refs/tags/1.8.7.tar.gz
-        sha256: c6782a28842b1c0478524ac06a4f2ede784038ee298d6e2162c0b089c4306a3c
+        url: https://github.com/BLAKE3-team/BLAKE3/archive/refs/tags/1.8.9.tar.gz
+        sha256: e5c4e4cc0cf38530aa34ed9db3579e0bcfb8a130029f724196a7e8ec9be69748
 
   - name: iceoryx2
     buildsystem: cmake-ninja
@@ -86,8 +86,8 @@ modules:
         CARGO_NET_OFFLINE: 'true'
     sources:
       - type: archive
-        url: https://github.com/eclipse-iceoryx/iceoryx2/archive/refs/tags/v0.10.0.tar.gz
-        sha256: ef14e6b8f7cbb003dc0f67f06dd00436fe4ed3ddd97154efde5796bc441d0265
+        url: https://github.com/eclipse-iceoryx/iceoryx2/archive/refs/tags/v0.10.1.tar.gz
+        sha256: f6ad9608f61b93e7578645ef738c3b56ea980761f8765ee47aa49423cb12d763
       - modules/iceoryx2-cargo-sources.json
 
   - name: quill
@@ -95,8 +95,8 @@ modules:
     builddir: true
     sources:
       - type: archive
-        url: https://github.com/odygrd/quill/releases/download/v13.1.0/quill-13.1.0.zip
-        sha256: f4dbdc05f4cb65964a46cfd0b0a3f6508cadd9f1022dd50f026bf207d3f5e183
+        url: https://github.com/odygrd/quill/releases/download/v14.1.0/quill-14.1.0.zip
+        sha256: 00e40a1938728385e8bb1af777e31aeb12e0861f8512904c4cc663afcfadf3bc
 
   - name: mimalloc
     buildsystem: cmake-ninja
@@ -110,8 +110,8 @@ modules:
       - -DMI_INSTALL_TOPLEVEL:BOOL=ON
     sources:
       - type: archive
-        url: https://github.com/microsoft/mimalloc/releases/download/v3.6.0/mimalloc-v3.6.0-source.tar.gz
-        sha256: 05b45988f07a940831ad156f10b0aeb84805b1f030004488939efe08f718b4c7
+        url: https://github.com/microsoft/mimalloc/releases/download/v3.7.2/mimalloc-v3.7.2-source.tar.gz
+        sha256: 8be39ceb19198426d24cb9acaa42a79059c6e2d61098836e83e331bf99b3d696
 
   - name: openblas
     no-autogen: true
@@ -207,13 +207,22 @@ modules:
       - -Dudevdir=/app/lib/udev
     build-options:
       arch:
+        x86_64:
+          append-pkg-config-path: /app/lib/x86_64-linux-gnu/pkgconfig
         aarch64:
+          append-pkg-config-path: /app/lib/aarch64-linux-gnu/pkgconfig
           config-opts:
             - -Ddisabled-modules=intan-rhx,open-ephys-acq
     sources:
       - type: git
         url: https://github.com/syntalos/syntalos.git
-        tag: v3.2.2
-        commit: fcc35fbe83bda16431d7464964a2c0dc78ea1f6b
+        tag: v3.3.0
+        commit: d02ba7cd61cf2f2071a9a69a8f0a2e61169f46ed
         # there's broken LFS objects in liboni (which we don't need), so we can't have this on
         disable-lfs: true
+      # Weft host library, used by the weft-io module (Meson subproject, so it can't be a separate module)
+      - type: git
+        url: https://github.com/syntalos/weft.git
+        tag: v0.1.0
+        commit: b5af8483e6d65bd932c3729d32227266c169d4e0
+        dest: vendor/wrap/weft

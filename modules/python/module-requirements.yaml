@@ -10,20 +10,20 @@ modules:
         --prefix=${FLATPAK_DEST} "virtualenv" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/c1/2b/238f02a4927fa2e27aa995371d240a468b52e42eae44a678434aff736b38/distlib-0.4.4-py2.py3-none-any.whl
-        sha256: cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638
+        url: https://files.pythonhosted.org/packages/1d/d5/c1a09b870fda9602ec8fd697dbf9db64c326221326739df18e40dc3c8e25/distlib-0.4.5-py2.py3-none-any.whl
+        sha256: 5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61
       - type: file
-        url: https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl
-        sha256: 301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e
+        url: https://files.pythonhosted.org/packages/3f/dd/9b153251469546d20f2d13a44f5d36d49408c579753fbd74355f486270ad/filelock-4.5.2-py3-none-any.whl
+        sha256: bd250d511fb69a67f480ede4ba2a92a88cfbf880157d4dd581bb116e5d79ff70
       - type: file
-        url: https://files.pythonhosted.org/packages/69/2b/887969ef4bb53e0cb271dc7c3f4a73d50c5d58bb88aeaae311e3340cd57e/platformdirs-4.14.0-py3-none-any.whl
-        sha256: 1dadfc59a8a5d7565b3d9270ae8fa71c065595352c4277b41c11ee6c222c4b91
+        url: https://files.pythonhosted.org/packages/30/d1/e53f93d1c9aa896c5ac3519fe96f159a04b7f2c141ffe44c5791014ea0ac/platformdirs-4.14.10-py3-none-any.whl
+        sha256: 07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207
       - type: file
-        url: https://files.pythonhosted.org/packages/57/e4/1c7c388e874222c28afb92fe3ebfeebe55555276523ba7aab0a82a10b2b5/python_discovery-1.6.7-py3-none-any.whl
-        sha256: 5422f67e5f533bb02d7b73de1c422ed74037536fd869e05156c07565926ec68e
+        url: https://files.pythonhosted.org/packages/a8/8e/92151d39ce927d3c568748eca74c06b20ead0ff64d96f33f800cc0d69c96/python_discovery-1.9.12-py3-none-any.whl
+        sha256: 097f976582fd19a46aa223d91a36f8b1778f5739724623d7df18bd4165cecd2b
       - type: file
-        url: https://files.pythonhosted.org/packages/ce/23/cdab19d3a9da42ca0938081e163e25f81e610141800ead743ba1ee881f0e/virtualenv-21.15.1-py3-none-any.whl
-        sha256: 0d14a991689c67600316880eadc0a37b7690cb632e3b4ac67e2bc05b2b2e24a4
+        url: https://files.pythonhosted.org/packages/ac/93/8543497e133b6d9494412b2c5fae4e79bd5dbe73b29ff09b5c57ff855947/virtualenv-21.17.5-py3-none-any.whl
+        sha256: 29b636fa839139eaf473a5cbb6ef4459af1ed8bb9b4b0be5dcc337f42a3073a6
   - name: python3-tomlkit
     buildsystem: simple
     build-commands:
@@ -31,8 +31,8 @@ modules:
         --prefix=${FLATPAK_DEST} "tomlkit" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/da/46/7d84138a60a8bd796825b2d38ebe92d0d16501ca57d501b7c5d677401bbc/tomlkit-0.15.2-py3-none-any.whl
-        sha256: 05562412163a3037b94497385fb7f9204c637bc605af7a48199e41cf2272f437
+        url: https://files.pythonhosted.org/packages/c3/49/6b0a22e69c844c0b18cb66c206bdd791693d0cf845badc5f84e6448f2192/tomlkit-0.15.3-py3-none-any.whl
+        sha256: a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1
   - name: python3-pyserial
     buildsystem: simple
     build-commands:
